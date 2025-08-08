@@ -1,1 +1,0 @@
-total_tokens=210426 prompt_tokens=203863 cached_prompt_tokens=0 completion_tokens=6563 successful_requests=6

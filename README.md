@@ -1,71 +1,75 @@
 # PharmaAI Crew
 
-## À propos du projet
+## Project Status
 
-PharmaAI Crew est un système d'agents IA conçu pour assister les pharmaciens d'officine, en particulier les débutants, dans leurs tâches quotidiennes. Le projet s'appuie sur le framework [crewAI](https://crewai.com) pour orchestrer une équipe d'agents spécialisés qui collaborent pour rechercher des informations, analyser des documents et fournir des réponses précises à des questions pharmaceutiques complexes.
+This project is no longer in active development. It was a great learning experience, but it is not being maintained.
 
-L'objectif est de fournir un outil fiable et efficace pour aider à la prise de décision et alléger la charge de travail en automatisant les tâches de recherche d'informations.
+## About the Project
 
-## Démarrage rapide
+PharmaAI Crew is an AI agent system designed to assist community pharmacists, especially beginners, in their daily tasks. The project uses the [crewAI](https://crewai.com) framework to orchestrate a team of specialized agents who collaborate to research information, analyze documents, and provide accurate answers to complex pharmaceutical questions.
 
-Suivez ces étapes pour installer et lancer le projet sur votre machine.
+The goal is to provide a reliable and efficient tool to aid in decision-making and lighten the workload by automating information retrieval tasks.
 
-### Prérequis
+## Quick Start
 
-Assurez-vous d'avoir Python (version >= 3.10 et < 3.13) installé sur votre système. Ce projet utilise [UV](https://docs.astral.sh/uv/) pour la gestion des dépendances.
+Follow these steps to install and run the project on your machine.
+
+### Prerequisites
+
+Make sure you have Python (version >= 3.10 and < 3.13) installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management.
 
 ### Installation
 
-1.  **Installer UV** (si ce n'est pas déjà fait) :
+1.  **Install UV** (if not already installed):
     ```bash
     pip install uv
     ```
 
-2.  **Installer les dépendances du projet** :
-    Depuis la racine du projet, exécutez la commande suivante pour créer un environnement virtuel et installer les paquets nécessaires :
+2.  **Install project dependencies**:
+    From the project root, run the following command to create a virtual environment and install the necessary packages:
     ```bash
     crewai install
     ```
 
 ### Configuration
 
-Avant de lancer le projet, vous devez configurer votre clé d'API EXASearch, OpenRouter et LangTrace.
+Before launching the project, you need to configure your EXASearch, OpenRouter, and LangTrace API keys.
 
-1.  Ouvrez le fichier `.env` et ajoutez votre clé d'API :
+1.  Open the `.env` file and add your API keys:
     ```
-    EXA_API_KEY="votre_clé_api_ici"
-    OPENROUTER_API_KEY="votre_clé_api_ici"
-    LANGTRACE_API_KEY="votre_clé_api_ici"
+    EXA_API_KEY="your_api_key_here"
+    OPENROUTER_API_KEY="your_api_key_here"
+    LANGTRACE_API_KEY="your_api_key_here"
     ```
 
-## Utilisation
+## Usage
 
-Pour lancer la mission de votre équipe d'agents, exécutez la commande suivante depuis le dossier racine de votre projet :
+To launch your agent crew's mission, run the following command from the project's root folder:
 
 ```bash
 uvicorn src.pharmaai.gradio_app:app
 ```
 
-Cette commande lancera une page gradio qui permet de :
-1. Avoir une fenetre de chat pour poser sa question pharmaceutique
-2. Lancer plusieurs chats en parallèle
+This command will launch a Gradio page that allows you to:
+1. Have a chat window to ask your pharmaceutical question
+2. Launch multiple chats in parallel
 
-## Personnalisation
+## Customization
 
-Vous pouvez adapter le comportement de votre équipe en modifiant les fichiers de configuration :
+You can adapt your team's behavior by modifying the configuration files:
 
--   `src/pharmaai/config/agents.yaml` : Définissez les rôles, objectifs et outils de vos agents.
--   `src/pharmaai/config/tasks.yaml` : Décrivez les tâches que les agents doivent accomplir.
--   `src/pharmaai/crew.py` : Ajoutez votre propre logique, des outils personnalisés ou des arguments spécifiques.
--   `src/pharmaai/main.py` : Modifiez les entrées (inputs) pour vos agents et vos tâches.
+-   `src/pharmaai/config/agents.yaml`: Define the roles, goals, and tools of your agents.
+-   `src/pharmaai/config/tasks.yaml`: Describe the tasks that the agents must accomplish.
+-   `src/pharmaai/crew.py`: Add your own logic, custom tools, or specific arguments.
+-   `src/pharmaai/main.py`: Modify the inputs for your agents and tasks.
 
 ## Support
 
-Pour toute question ou suggestion concernant PharmaAI Crew ou le framework `crewAI` :
+For any questions or suggestions regarding PharmaAI Crew or the `crewAI` framework:
 
--   Consultez la [documentation officielle](https://docs.crewai.com)
--   Visitez le [dépôt GitHub de crewAI](https://github.com/joaomdmoura/crewai)
--   Rejoignez la communauté sur [Discord](https://discord.com/invite/X4JWnZnxPb)
+-   Consult the [official documentation](https://docs.crewai.com)
+-   Visit the [crewAI GitHub repository](https://github.com/joaomdmoura/crewai)
+-   Join the community on [Discord](https://discord.com/invite/X4JWnZnxPb)
 
 ---
-Créons des merveilles ensemble avec la puissance et la simplicité de crewAI.
+Let's create wonders together with the power and simplicity of crewAI.
